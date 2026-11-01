@@ -1,0 +1,3 @@
+1-11-2026:
+Agent playing around incense burner in champ fight perfectly!
+http://127.0.0.1:8000/gumbel-tree/?run=%2Fhome%2Fsborowsk%2Fproject%2Fsts%2Fcombat_rl%2Fruns%2Fschema%3Dgumbel_nn_combat_v1%2Fdate%3D2026-11-01%2Fid%3Dgumbel-nn-champ25-64s-mix50-20261031&iteration=135&fight=champ25%3Adeck-fc706d70%3Avalidation%3A0&moves=1%2C2%2C0%2C2147483648%2C3%2C1%2C0%2C1%2C4%2C2%2C2%2C1%2C0%2C3%2C2%2C1%2C2147483648%2C6%2C4%2C4%2C6%2C5%2C4%2C2147483648%2C3%2C3%2C2147483648%2C4%2C5%2C0%2C2147483648%2C3%2C0%2C2147483648%2C6%2C4&at=27&sims=64&particles=8&gumbel_scale=0&rollout_mix=0&rescale_values=false
